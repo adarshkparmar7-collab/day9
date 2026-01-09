@@ -1,0 +1,115 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Page Layout */
+.profile-container {
+    min-height: 100vh;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Profile Card */
+.profile-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Profile Image */
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* Text */
+.profile-card h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.role {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #ffffff;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.buttons a:hover {
+    background-color: #0056b3;
+}
+
+/* ========================= */
+/* Responsive Media Queries */
+/* ========================= */
+
+/* Tablet */
+@media (min-width: 768px) {
+    .profile-card {
+        max-width: 500px;
+    }
+
+    .profile-card h1 {
+        font-size: 28px;
+    }
+
+    .bio {
+        font-size: 15px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .profile-container {
+        background: linear-gradient(to right, #e3f2fd, #ffffff);
+    }
+
+    .profile-card {
+        max-width: 600px;
+        padding: 35px;
+    }
+
+    .profile-card img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .buttons a {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+}
